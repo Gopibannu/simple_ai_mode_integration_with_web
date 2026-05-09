@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero-section {
+  min-height: 100vh;
+  /* Using a linear gradient overlay to make text readable */
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+              url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers the card vertically */
+  align-items: center;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.header-text {
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.header-text h1 {
+  font-size: 2.5rem;
+  line-height: 1.2; /* Fixes the bunched-up text in your screenshot */
+  font-weight: 800;
+  max-width: 500px;
+}
+
+/* The White Card */
+.input-card {
+  background: white;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Grid for Side-by-Side Inputs */
+.input-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two equal columns */
+  gap: 24px; /* Space between inputs */
+  margin-bottom: 24px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  background-color: #f9fafb; /* Light grey for input fields */
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.predict-btn {
+  width: 100%;
+  padding: 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.predict-btn:hover {
+  background: #1d4ed8;
+}
+/* Tablet and Mobile Responsive Logic */
+@media (max-width: 768px) {
+  .header-text h1 {
+    font-size: 1.8rem; /* Mobile lo heading size thaggistham */
+  }
+
+  .input-card {
+    padding: 20px; /* Spacing thaggistham */
+    margin: 10px;
+  }
+
+  .input-grid {
+    grid-template-columns: 1fr; /* Rendu columns nunchi single column ki marchestham */
+    gap: 15px;
+  }
+
+  .result-price {
+    font-size: 2.5rem; /* Price text size thaggistham */
+  }
+}
